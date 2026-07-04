@@ -135,9 +135,13 @@ body {
 .LeftButtons {
     display: flex;
     width: fit-content;
-    height: fit-content;
+    height: 300px;
     border-right: 1px solid whitesmoke;
+    align-items: center;
     padding: 3em;
+}
+.LeftButtons a{
+ height: fit-content;
 }
 
 .RigthButtons {
